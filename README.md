@@ -1,4 +1,4 @@
-# Bad_Dream_CourseWork_8
+# Course_Work_5
 
 # Трекер привычек
 
@@ -15,7 +15,7 @@
 1. Клонируйте репозиторий:
 
 ```
-git clone https://github.com/BadDream666/CourseWork_8.git
+git clone https://github.com/ildaryagudin/Course_Work_5.git
 ```
 ## Конфигурация
 1. Создайте виртуальное окружение poetry.
